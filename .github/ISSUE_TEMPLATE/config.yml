@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions
+    url: https://github.com/gearrium-com/gearrium/discussions
+    about: Ask usage and self-hosting questions in Discussions instead of the issue tracker.
+  - name: Documentation
+    url: https://doc.gearrium.com
+    about: Product and self-hosting documentation.
+  - name: Packaging and release notes
+    url: https://github.com/gearrium-com/gearrium-community-distroless
+    about: Compose files, images, and release notes.

@@ -1,0 +1,85 @@
+name: Bug report
+description: Something is broken or behaves differently than documented.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please search existing issues first, and include your edition — it changes what we can reproduce.
+
+        Do not paste secrets, tokens, private hostnames, or customer data. Replace them with placeholders.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Describe the actual behavior you observed.
+      placeholder: Creating a record from a form leaves the table view stale until reload.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps, starting from a fresh session or deployment.
+      placeholder: |
+        1. Open the base ...
+        2. Submit the form ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      description: What you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: How you run Gearrium and where the bug shows up.
+      value: |
+        - Deployment: Docker Compose / other
+        - Image tag:
+        - Version (if shown in the app):
+        - OS / arch:
+        - Reverse proxy (if any):
+        - Browser and version (for UI issues):
+    validations:
+      required: true
+
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      description: Which edition are you running?
+      options:
+        - Community
+        - Standard
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant log lines or the error output. Redact tokens and private data.
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I removed secrets, tokens, and private hostnames from this report.
+          required: true
