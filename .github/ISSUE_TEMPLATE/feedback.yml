@@ -1,0 +1,38 @@
+name: Feedback
+description: Tell us what you think about Gearrium — what works, what doesn't.
+title: "[Feedback]: "
+labels: ["feedback", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking a moment to share your feedback!
+  - type: textarea
+    id: general-feedback
+    attributes:
+      label: Your feedback
+      description: What did you like? What was confusing or missing?
+      placeholder: Type your feedback here...
+    validations:
+      required: true
+  - type: dropdown
+    id: context
+    attributes:
+      label: Where did this happen?
+      options:
+        - Demo / website
+        - Onboarding / signup
+        - A specific feature
+        - General / overall
+    validations:
+      required: true
+  - type: dropdown
+    id: sentiment
+    attributes:
+      label: Overall impression
+      options:
+        - Loved it
+        - It was okay
+        - It frustrated me
+    validations:
+      required: true
